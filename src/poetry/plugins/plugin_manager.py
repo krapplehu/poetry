@@ -210,7 +210,7 @@ class ProjectPluginCache:
                     # Do not add the package to installed_packages so that
                     # the solver does not consider it.
                 missing_plugin_count -= 1
-                if missing_plugin_count == 0:
+                if missing_plugin_count == 0 and not insufficient_plugins:
                     break
             else:
                 installed_packages.append(package)
